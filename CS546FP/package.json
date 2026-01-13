@@ -1,0 +1,34 @@
+{
+  "name": "cs546final",
+  "version": "1.0.0",
+  "description": "Final proj for da 546",
+  "main": "mong.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "start": "node app.js"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oldmansavva/CS546Final.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/oldmansavva/CS546Final/issues"
+  },
+  "homepage": "https://github.com/oldmansavva/CS546Final#readme",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.2",
+    "express-session": "^1.18.1",
+    "lodash": "^4.17.21",
+    "mongodb": "^6.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.17"
+  }
+}
