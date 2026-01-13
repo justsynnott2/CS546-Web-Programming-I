@@ -1,0 +1,18 @@
+<div id="homeView">
+
+    <h1 id="appTitle">Lab 10 - Login Systems</h1>
+    <p id="siteDescription">This is a login system for lab 10</p>
+
+    {{#if loggedin}}
+        {{#if user}}
+            <a id="userlink" href="/user">User Page</a>
+        {{else}}
+            <a id="userlink" href="/user">User Page</a>
+            <a id="superuserlink" href="/superuser">Super User Page</a>
+        {{/if}}
+    {{else}}
+        <a id="signuplink" href="/register">Register Here</a>
+        <a id="loginlink" href="/login">Login Here</a>
+    {{/if}}
+
+</div>

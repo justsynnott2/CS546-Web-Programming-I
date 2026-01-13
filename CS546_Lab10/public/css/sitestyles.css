@@ -1,0 +1,77 @@
+/* Styling
+You will create a CSS stylesheet in /public/css/sitestyles.css; this file should have at least 5 rulesets.  You will need to utilize all 5 rulesets on each of the pages (not every page has to use all 5 rulesets each but all 5 rulesets must be utilized by the various pages in your application).  So you can have some rulesets for one page, some for another page but there needs to be at least 5 total rulesets that are used between all the pages.   Depending of the user's theme preferences stored in the session, your pages will be displayed using the user's theme preferences. The background of the page should be the background color preference they selected when they signed up, and the font color will be the font color they selected when they signed up. ALL pages must have the theme applied when a user is logged in. 
+
+*/
+
+footer{
+    text-align: center;
+}
+
+#error{
+    text-align: center;
+    color: red;
+    font-weight: bold;
+}
+
+#signin-form {
+    text-align: center;
+    padding: 10px;
+}
+
+#register_link{
+    display: block;
+    text-align: center;
+    padding: 10px;
+}
+
+#signup-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#signin_link {
+    display: block;
+    text-align: center;
+    padding: 10px;
+}
+
+#signupDate {
+    text-align: center;
+}
+
+#lastLogin {
+    text-align: center;
+}
+
+#quote {
+    text-align: center;
+}
+
+#superUserLink {
+    display: block;
+    text-align: center;
+    padding: 10px;
+}
+
+#userLink {
+    display: block;
+    text-align: center;
+    padding: 10px;
+}
+
+#signoutLink {
+    display: block;
+    text-align: center;
+    padding: 10px;
+}
+
+#signoutText {
+    text-align: center;
+}
+
+#homeView{
+    text-align: center;
+    padding: 10px;
+}

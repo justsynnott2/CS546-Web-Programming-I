@@ -1,0 +1,15 @@
+{
+  "name": "cs-546-lab-4",
+  "version": "1.0.0",
+  "description": "My Lab 4 Module",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Justin Synnott 20014172",
+  "license": "ISC",
+  "dependencies": {
+    "mongodb": "6.14"
+  }
+}

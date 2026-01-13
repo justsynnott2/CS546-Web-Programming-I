@@ -1,0 +1,40 @@
+{{!--
+
+registration handlebars
+
+--}}
+
+<form method="POST" name="signup-form" id="signup-form">
+    <label>First Name:</label>
+    <input type="text" name="firstName" id="firstName">
+
+    <label>Last Name:</label>
+    <input type="text" name="lastName" id="lastName">
+
+    <label>User Id:</label>
+    <input type="text" name="userId" id="userId">
+
+    <label>Password:</label>
+    <input type="password" name="password" id="password">
+
+    <label>Confirm Password:</label>
+    <input type="password" name="confirmPassword" id="confimPassword">
+
+    <label>Favorite Quote:</label>
+    <input type="text" name="favoriteQuote" id="favoriteQuote">
+
+    <label>Background Color:</label>
+    <input type="color" name="backgroundColor" id="backgroundColor">
+
+    <label>Font Color:</label>
+    <input type="color" name="fontColor" id="fontColor">
+
+    <select name="role" id="role">
+        <option value="superuser">Super User</option>
+        <option value="user">User</option>
+    </select>
+
+    <button name="submitButton" id="submitButton">Submit</button>
+</form>
+
+<a href="/login" id="signin_link">Already have an account? Click here to sign-in</a>

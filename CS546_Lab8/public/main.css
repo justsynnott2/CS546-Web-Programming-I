@@ -1,0 +1,61 @@
+/*This file should have 10 CSS rulesets */
+h1 {
+    color: red;
+    text-align: center;
+    font-family: "copperplate", fantasy; 
+}
+
+p{
+    color: white;
+}
+
+#homeDescription {
+    text-align: center;
+}
+
+form{
+    text-align: center;
+}
+
+label{
+    font-weight: bold;
+    color: white;
+}
+
+body{
+    background-color: darkblue;
+}
+
+#search{
+    background-color: red;
+    color: white;
+}
+
+h2{
+    color: white;
+}
+
+ol{
+    color:white;
+}
+
+ul{
+    color:white;
+}
+
+a:link{
+    color:white;
+}
+
+a:visited{
+    color:white;
+}
+
+#again{
+    color:red;
+}
+
+img{
+    outline: solid;
+    outline-color: white;
+}

@@ -1,0 +1,53 @@
+/*
+You should have 10 total rulesets that apply to your various elements on the page. You can include more than 10 if you so desire. 
+
+*/
+body{
+    background-color: lightcoral;
+}
+
+h1{
+    text-align: center;
+    font-weight: bolder;
+    color: maroon;
+}
+
+h2{
+    color: blue;
+    font-weight: bold;
+    padding: 10px;
+}
+
+p{
+    color: red;
+}
+
+ul{
+    color: blue;
+}
+
+footer{
+    text-align: center;
+    font-weight: bold;
+    color: maroon;
+}
+
+#searchForm{
+    text-align: center;
+    padding: 10px;
+}
+
+#search_term{
+    color: blue;
+}
+
+label{
+    color: blue;
+    font-weight: bold;
+}
+
+button{
+    background-color: blue;
+    color: red;
+    font-weight: bold;
+}

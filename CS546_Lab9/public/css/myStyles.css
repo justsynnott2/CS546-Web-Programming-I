@@ -1,0 +1,60 @@
+/*
+You will style your page using at least 10 CSS rule-sets for general CSS styling. You will place the CSS in this file.
+
+You must style the is-odd class to make text have a color of #0000FF and is-even class to make text have a color of #FF0000. Both is-odd and is-even should also be bold (these can count as 2 of your 10 rule-sets) 
+*/
+
+.is-odd{
+    font-weight: bold;
+    color: #0000FF;
+}
+
+.is-even{
+    font-weight: bold;
+    color: #FF0000;
+}
+
+body{
+    background-color: rgb(169, 107, 177);
+}
+
+h1{
+    text-align: center;
+    font-weight: bold;
+    color:rgb(102, 11, 181);
+}
+
+footer{
+    text-align: center;
+    font-weight: bold;
+    color:rgb(102, 11, 181);
+}
+
+#arraySortForm{
+    text-align: center;
+}
+
+#input_sorted{
+    text-align: center;
+}
+
+label{
+    font-weight: bold;
+    color:rgb(102, 11, 181);
+}
+
+#submitButton{
+    font-weight: bold;
+    background-color: rgb(102, 11, 181);
+    color:rgb(169, 107, 177);
+}
+
+#error{
+    text-align: center;
+    font-weight: bold;
+    color: #6b0f0f;
+}
+
+#array_input{
+    border: rgb(102, 11, 181);
+}
